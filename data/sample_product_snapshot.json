@@ -1,0 +1,18 @@
+{
+    "order_id": "ORDER_001",
+    "product_id": "PRODUCT_001",
+    "product_name": "无线蓝牙耳机",
+    "snapshot_time": "2026-12-06 20:15:00",
+    "product_description": "真无线蓝牙耳机，左右耳独立播放，支持双耳通话。",
+    "specifications": {
+        "bluetooth_version": "5.3",
+        "battery_life": "6小时",
+        "color": "黑色",
+        "warranty": "12个月"
+    },
+    "seller_promises": [
+        "左右耳均可正常播放声音",
+        "支持蓝牙无线连接",
+        "提供12个月质保"
+    ]
+}

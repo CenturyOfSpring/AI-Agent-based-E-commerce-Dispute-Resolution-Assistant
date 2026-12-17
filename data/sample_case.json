@@ -1,0 +1,10 @@
+{
+    "case_id": "CASE_001",
+    "order_id": "ORDER_001",
+    "product_name": "无线蓝牙耳机",
+    "order_amount": 299.00,
+    "buyer_claim": "商品存在质量问题，要求退款",
+    "seller_statement": "商品发货前检测正常，拒绝退款",
+    "logistics_status": "已签收",
+    "refund_requested": true
+}

@@ -1,0 +1,9 @@
+{
+    "order_id": "ORDER_001",
+    "case_id": "CASE_001",
+    "product_name": "无线蓝牙耳机",
+    "order_amount": 299.00,
+    "payment_status": "已支付",
+    "order_status": "已完成",
+    "logistics_status": "已签收"
+}

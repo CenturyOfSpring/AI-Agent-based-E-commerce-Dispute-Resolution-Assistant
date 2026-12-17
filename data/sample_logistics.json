@@ -1,0 +1,28 @@
+{
+    "order_id": "ORDER_001",
+    "tracking_number": "SF1234567890",
+    "carrier": "顺丰速运",
+    "logistics_status": "已签收",
+    "tracking_events": [
+        {
+            "time": "2026-12-07 09:00:00",
+            "status": "已揽收",
+            "location": "深圳市"
+        },
+        {
+            "time": "2026-12-07 15:30:00",
+            "status": "运输中",
+            "location": "广州市"
+        },
+        {
+            "time": "2026-12-08 08:20:00",
+            "status": "派送中",
+            "location": "北京市"
+        },
+        {
+            "time": "2026-12-08 14:10:00",
+            "status": "已签收",
+            "location": "北京市"
+        }
+    ]
+}

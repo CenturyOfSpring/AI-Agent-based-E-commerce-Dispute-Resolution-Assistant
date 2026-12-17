@@ -1,0 +1,44 @@
+# Python 虚拟环境与缓存
+agent01/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# 本地环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 前端依赖、构建产物与缓存
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+
+# 本地运行数据与数据库
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# 规则原文、知识切片、向量及本地索引由使用者自行准备
+knowledge_base/raw/
+knowledge_base/processed/
+knowledge_base/vector_db/
+
+# 本地编辑器及个人笔记
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+prompt.txt
+process.pptx
+对照草纸.txt

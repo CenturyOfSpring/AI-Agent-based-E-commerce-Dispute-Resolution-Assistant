@@ -1,0 +1,26 @@
+{
+    "case_id": "CASE_001",
+    "order_id": "ORDER_001",
+    "evidence_items": [
+        {
+            "evidence_id": "EV_001",
+            "submitted_by": "buyer",
+            "evidence_type": "video",
+            "file_name": "buyer_left_ear_no_sound.mp4",
+            "description": "买家提供的视频，声称展示了耳机左耳无法正常播放声音的情况。",
+            "submission_time": "2026-12-08 15:35:00",
+            "verification_status": "待核验",
+            "is_simulated": true
+        },
+        {
+            "evidence_id": "EV_002",
+            "submitted_by": "seller",
+            "evidence_type": "inspection_report",
+            "file_name": null,
+            "description": "卖家声称商品发货前检测正常，但尚未提交检测报告。",
+            "submission_time": null,
+            "verification_status": "未提交",
+            "is_simulated": true
+        }
+    ]
+}
